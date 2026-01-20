@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    /* Linguagem/Runtime */
+    "target": "ES2020",
+    "lib": ["ES2020"],
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+
+    /* Projeto */
+    "rootDir": ".",
+    "outDir": "dist",
+
+    /* Interop / DX */
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+
+    /* Qualidade */
+    "strict": true
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
